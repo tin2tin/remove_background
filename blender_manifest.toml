@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "remove_background"
+version = "1.4.0"
+name = "Remove Background"
+tagline = "Remove the background from a VSE movie or image strip"
+maintainer = "Ported from tin2tin/remove_background for Blender 5.3"
+type = "add-on"
+
+tags = ["Sequencer"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Save transparent PNG frames next to the source video or to a chosen folder"

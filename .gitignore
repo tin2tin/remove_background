@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+.DS_Store
+Thumbs.db
+*.zip
+dist/
+
+# Logs, temp files, editor/IDE folders
+*.log
+*.tmp
+.pytest_cache/
+.vscode/
+.idea/
+
+# Add-on job artifacts written next to a test clip inside the repo
+*_nobg_frames/
+_remove_background_job.json
+_remove_background_worker.py
